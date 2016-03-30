@@ -22,3 +22,4 @@ O protocolo HTTP é utilizado pelos navegadores para se comunicar com servidores
 	- [[Criação e Atualização de cadastros alternativa (Importação)|Como-Funciona#Criação e Atualização de cadastros alternativa (Importação)]]
 - [[Entidades para integração]]
 	- [[Unidades]]
+	- [[Embalagens]]
