@@ -54,7 +54,7 @@ Seguindo o nosso exemplo de produto, deve executar o comando HTTP POST para a ur
 		"produto": {			
 				"idImportado": "987",
 				"nome": "Meu Produto"
-	         }
+	                   }
 	}
 
 Em caso de sucesso, será retornado o StatusCode 200 (OK).
