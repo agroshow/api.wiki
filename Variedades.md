@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `estado` (Enum) (__obrigatório__): Aceita um entre ATIVO, INATIVO e BLOQUEADO.
 - `nome` (String: 30) (__obrigatório__)
 - `especie`
-  - `idImportado` (String: 15) (__obrigatório__): ID referente a entidade [[Espécie]]
+  - `idImportado` (String: 15) (__obrigatório__): ID referente a entidade [[Espécies]]
 - `tecnologia`
   - `idImportado` (String: 15) (__obrigatório__): ID referente a entidade [[Tecnologias]]
 
