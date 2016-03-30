@@ -51,7 +51,7 @@ Este modo permite que você crie e atualize as entidades no Agroshow utilizando 
 Seguindo o nosso exemplo de produto, deve executar o comando HTTP POST para a url http://api.agroshow.biz/api/produtos/importar e no corpo da requisição um objeto JSON semelhante ao descrito abaixo, onde __idIMportado__ é o ID de seu ERP.
 
 	{
-		"produto": {			{
+		"produto": {			
 				"idImportado": "987",
 				"nome": "Meu Produto"
 	         }
