@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `estado` (Enum) (__obrigatório__): Aceita um entre ATIVO, INATIVO e BLOQUEADO.
 - `nome` (String: 30) (__obrigatório__)
 - `obtentor`
-   - `idImportado' (String: 15) (__obrigatório__): ID para entidade [[Obtentor da tecnologia]]
+   - `idImportado` (String: 15) (__obrigatório__): ID para entidade [[Obtentor da tecnologia]]
 
 ### Exemplo
 
