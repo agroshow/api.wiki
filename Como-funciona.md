@@ -4,7 +4,7 @@
 
 Cada __entidade__ (Pedidos, Clientes, Produtos, etc) existente no Agroshow é acessível através de uma URL. Para fazer a leitura, cadastro e alteração destas entidades, você deverá executar alguns comandos HTTP nesta URL (os comandos serão detalhados mais adiante).
 
-Por exemplo, vamos analisar a entidade __Produto__. A URL que identifica os os produtos é a seguinte: http://api.agroshow.biz/api/produtos. Chamamos isto de __URL raíz__ da entidade Produtos. Ela representa todos os produtos cadastrados no sistema.
+Por exemplo, vamos analisar a entidade __Produto__. A URL que identifica os produtos é a seguinte: http://api.agroshow.biz/api/produtos. Chamamos isto de __URL raíz__ da entidade Produtos. Ela representa todos os produtos cadastrados no sistema.
 
 Cada registro individual também possui sua URL. Esta URL é sempre composta da URL raíz da entidade, __seguida pelo ID do registro__. Então, um produto cujo ID no banco de dados seja 123, será representado pela URL http://api.agroshow.biz/api/produtos/123.
 
@@ -41,3 +41,7 @@ Ao executar comandos POST e PUT, a API irá validar os dados enviados, de acordo
 			}
 		]
 	}
+
+### Criação e Atualização de cadastros alternativa (Importação)
+
+Este modo permite que você crie e atualize as entidades no Agroshow utilizando os ID's de seu próprio ERP. Assim não há necessidade de criar um controle do tipo: produto de ID 123 no Agroshow é equivalente ao produto 987 de seu ERP.
