@@ -20,3 +20,4 @@ O protocolo HTTP é utilizado pelos navegadores para se comunicar com servidores
 	- [[Excluindo Registros|Como-Funciona#excluindo-registros]]
 	- [[Validação de Dados|Como-Funciona#valida%C3%A7%C3%A3o-de-dados]]
 - [[Entidades para integração]]
+	- [[Unidades]]
