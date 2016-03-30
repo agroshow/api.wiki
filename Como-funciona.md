@@ -2,7 +2,7 @@
 ## Como funciona
 -->
 
-Cada __entidade__ (Pedidos, Clientes, Produtos, etc) existente no Agroshow é acessível através de uma URL. Para fazer a leitura, cadastro e alteração destas entidades, você deverá executar alguns comandos HTTP nesta URL (os comandos serão detalhados mais adiante).
+Cada __entidade__ (Pedidos, Clientes, Produtos, etc) existente no Agroshow é acessível através de uma URL. Para fazer a leitura, cadastro e alteração destas entidades, você deverá executar alguns comandos HTTP nesta URL http://api.agroshow.biz/api (os comandos serão detalhados mais adiante).
 
 Por exemplo, vamos analisar a entidade __Produto__. A URL que identifica os produtos é a seguinte: http://api.agroshow.biz/api/produtos. Chamamos isto de __URL raíz__ da entidade Produtos. Ela representa todos os produtos cadastrados no sistema.
 
