@@ -45,3 +45,16 @@ Ao executar comandos POST e PUT, a API irá validar os dados enviados, de acordo
 ### Criação e Atualização de cadastros alternativa (Importação)
 
 Este modo permite que você crie e atualize as entidades no Agroshow utilizando os ID's de seu próprio ERP. Assim não há necessidade de criar um controle do tipo: produto de ID 123 no Agroshow é equivalente ao produto 987 de seu ERP.
+
+*Este recurso é útil se você tem um fluxo de informação no sentido ERP -> Agroshow.*
+
+Seguindo o nosso exemplo de produto, deve executar o comando HTTP POST para a url http://api.agroshow.biz/api/produtos/importar e no corpo da requisição um objeto JSON semelhante ao descrito abaixo, onde __idIMportado__ é o ID de seu ERP.
+
+	{
+		"produto": {			{
+				"idImportado": "987",
+				"nome": "Meu Produto"
+	         }
+	}
+
+Em caso de sucesso, será retornado o StatusCode 200 (OK).
