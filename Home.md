@@ -19,6 +19,6 @@ O protocolo HTTP é utilizado pelos navegadores para se comunicar com servidores
 	- [[Atualizando Registros|Como-Funciona#atualizando-registros]]
 	- [[Excluindo Registros|Como-Funciona#excluindo-registros]]
 	- [[Validação de Dados|Como-Funciona#valida%C3%A7%C3%A3o-de-dados]]
-        - [[Criação e Atualização de cadastros alternativa (Importação)]]
+	- [[Como-Funciona#Criação e Atualização de cadastros alternativa (Importação)]]
 - [[Entidades para integração]]
 	- [[Unidades]]
