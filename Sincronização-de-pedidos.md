@@ -55,6 +55,25 @@ GET http://api.agroshow.biz/api/pedidos?_nq=liberados
            - `pais` 
              - `nome` (String: 30)
              - `sigla` (String: 10)
+  - `dataPrimeiroVencimento` (Date): no formato dd/MM/yyyy
+  - `dataUltimoVencimento` (Date): no formato dd/MM/yyyy
+  - `tipoFrete` (String: 10): um entre FIB, FOB
+  - `valorFrete` (Double)
+  - `valorTotal` (Double)
+  - `tipo` (String: 15): um entre VENDA, REMANEJAMENTO, BONIFICACAO, RESERVA, DEVOLUCAO
+  - `itens` uma lista de objetos Item
+     - `id` (Integer): ID do item pedido no Agroshow
+     - `produto`
+        - `id` (Integer): ID da entidade [[Produtos]] no Agroshow
+        - `idImportado` (String: 15): ID da entidade [[Produtos]] do seu ERP
+     - `quantidadePedido` (Double): Quantidade em unidade do produto.
+     - `percentualDesconto` (Double)
+     - `valorTabela` (Double): valor do produto na lista de preço
+     - `valorUnitario` (Double): valor unitário da venda
+     - `valorTotal` (Double)
+    
+
+ 
 
 
            
