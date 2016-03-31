@@ -156,6 +156,7 @@ X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
          "dataUltimoVencimento":"29/03/2016",
          "quantidadeParcelas":1,
          "transportadora":{
+            "id": 1,
             "idImportado":"123"
          },
          "tipoFrete":"FOB",
@@ -179,6 +180,7 @@ X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
          ],
          "status":"A_FATURAR",
          "vendedor":{
+            "id": 1,
             "idImportado":"123"
          },
          "parcelas":[
@@ -197,6 +199,7 @@ X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
 ```
 
 ## Notificando um faturamento
+
 
 ## Noticando uma devolução
 
