@@ -86,8 +86,17 @@ GET http://api.agroshow.biz/api/pedidos?_nq=liberados
     - `observacao` (String: 1000)
  - `status` (String: 15): um entre PENDENTE,A_REVISAR, AGUARDANDO_LIBERACAO, BLOQUEADO, FATURADO_PARCIAL, A_FATURAR, AGUARDAR_FATURAMENTO, FATURADO      
      
-```json
+### Exemplo
 
+GET http://api.agroshow.biz/api/pedidos?_nq=liberados
+
+Content-Type: application/json; charset=utf-8
+ 
+X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
+
+### Retorno
+
+```json
 {
    "pedidos":[
       {
