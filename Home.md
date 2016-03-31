@@ -33,3 +33,6 @@ O protocolo HTTP é utilizado pelos navegadores para se comunicar com servidores
 	- [[Vendedores]]
 	- [[Clientes]]
 - [[Sincronização de pedidos]]
+	- [[Recuperando a lista de pedidos|Sincronização de pedidos#Recuperando a lista de pedidos]]
+	- [[Notificando um faturamento|Sincronização de pedidos#Notificando um faturamento]]
+	- [[Noticando uma devolução|Sincronização de pedidos#Noticando uma devolução]]
