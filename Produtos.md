@@ -7,7 +7,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 
-- `idImportado` (String: 15) (__obrigatório__): Código do seu ERP para a unidade.
+- `idImportado` (String: 15) (__obrigatório__): Código do seu ERP para o produto.
 - `estado` (Enum) (__obrigatório__): Aceita um entre ATIVO, INATIVO e BLOQUEADO.
 - `nome` (String: 30) (__obrigatório__)
 - `isGenerico` (Boolean) (__obrigatório__): Neste caso o valor deve ser sempre __false__ 
