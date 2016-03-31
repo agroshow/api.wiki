@@ -15,7 +15,7 @@ GET http://api.agroshow.biz/api/pedidos?_nq=liberados
 ### Campos de retorno
 
 - `pedidos` uma lista de objetos Pedido
-   - `id` (Integer): ID do pedidono Agroshow
+   - `id` (Integer): ID do pedido no Agroshow
    - `numero` (String: 20): Número do pedido, pode ser do bloco do vendedor ou gerado pelo sistema
    - `cliente`
       - `id` (Integer): ID do cliente no Agroshow
