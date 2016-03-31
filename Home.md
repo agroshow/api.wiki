@@ -32,4 +32,4 @@ O protocolo HTTP é utilizado pelos navegadores para se comunicar com servidores
 	- [[Produtos]]
 	- [[Vendedores]]
 	- [[Clientes]]
-
+- [[Sincronização de pedidos]]
