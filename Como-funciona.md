@@ -14,7 +14,7 @@ Para buscar os registros de uma entidade, deve-se utilizar o comando HTTP GET.
 
 Se você fizer um GET na URL raíz da entidade, será retornada uma lista com os 20 primeiros registros cadastrados. Se você fizer GET na URL específica de 1 registro, será retornado apenas aquele registro individual.
 
-Por exemplo, para buscar os primeiros 50 produtos cadastrados, basta fazer um GET no endereço http://api.agroshow.biz/api/produtos?l=50. Onde "L" determina o máximo de registros a ser retornado, se você não especificar é assumido __l=20__. Para buscar o produto 1001, basta fazer GET no endereço http://api.agroshow.biz/api/produtos/1001.
+Por exemplo, para buscar os primeiros 50 produtos cadastrados, basta fazer um GET no endereço http://api.agroshow.biz/api/produtos?l=50. Onde l ("L") determina o máximo de registros a ser retornado, se você não especificar é assumido __l=20__. Para buscar o produto 1001, basta fazer GET no endereço http://api.agroshow.biz/api/produtos/1001.
 
 
 ### Criando Novos Registros
