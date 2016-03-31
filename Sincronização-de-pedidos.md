@@ -14,6 +14,52 @@ GET http://api.agroshow.biz/api/pedidos?_nq=liberados
 
 ### Retorno
 
+- `pedidos` uma lista de objetos Pedido
+   - `id` (Integer): ID do pedidono Agroshow
+   - `numero` (String: 20): Número do pedido, pode ser do bloco do vendedor ou gerado pelo sistema
+   - `cliente`
+      - `id` (Integer): ID do cliente no Agroshow
+      - `idImportado` (String: 15): ID da entidade [[Clientes]] de seu ERP
+   - `dataPedido` (Date): no formato dd/MM/yyyy
+   - `dataEntrega` (Date): no formato dd/MM/yyyy
+   - `observacao` (String: 1000)
+   - `enderecoEntrega`
+      - `tipo` (String: 15): um entre ENTREGA, COBRANCA, FATURAMENTO, RESIDENCIAL, COMERCIAL
+      - `codigoPostal` (String: 10): CEP
+      - `numero` (String: 10)
+      - `logradouro` (String: 30)
+      - `complemento` (String: 30)
+      - `bairro` (String: 30)
+      - `cidade`
+        - `nome` (String: 30)
+        - `ibge` (String: 15)
+        - `uf`
+           - `nome` (String: 30)
+           - `sigla` (String: 10)
+           - `pais` 
+             - `nome` (String: 30)
+             - `sigla` (String: 10)
+   - `enderecoFaturamento`
+      - `tipo` (String: 15): um entre ENTREGA, COBRANCA, FATURAMENTO, RESIDENCIAL, COMERCIAL
+      - `codigoPostal` (String: 10): CEP
+      - `numero` (String: 10)
+      - `logradouro` (String: 30)
+      - `complemento` (String: 30)
+      - `bairro` (String: 30)
+      - `cidade`
+        - `nome` (String: 30)
+        - `ibge` (String: 15)
+        - `uf`
+           - `nome` (String: 30)
+           - `sigla` (String: 10)
+           - `pais` 
+             - `nome` (String: 30)
+             - `sigla` (String: 10)
+
+
+           
+      
+
 ```json
 
 {
@@ -89,10 +135,9 @@ GET http://api.agroshow.biz/api/pedidos?_nq=liberados
                   "id":1,
                   "idImportado":"1"
                },
-               "quantidadeFaturada":0,
-               "quantidadeDevolvida":0.0,
                "quantidadePedido":2.0,
                "percentualDesconto":0,
+               "valorTabela":120.0,
                "valorUnitario":120.0,
                "valorTotal":240.0
             }
