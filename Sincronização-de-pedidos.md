@@ -150,7 +150,7 @@ X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
                   }
                }
             },
-            "tipo":"ENTREGA"
+            "tipo":"FATURAMENTO"
          },
          "dataPrimeiroVencimento":"29/04/2016",
          "dataUltimoVencimento":"29/03/2016",
