@@ -12,7 +12,7 @@ Este modo de sincronização atende o seguinte fluxo de operação:
 
 GET http://api.agroshow.biz/api/pedidos?_nq=liberados
 
-### Retorno
+### Campos de retorno
 
 - `pedidos` uma lista de objetos Pedido
    - `id` (Integer): ID do pedidono Agroshow
