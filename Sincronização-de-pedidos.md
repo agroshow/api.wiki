@@ -200,6 +200,17 @@ X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
 
 ## Notificando um faturamento
 
+```json
+{
+   "movimentacao":{
+      "dataEmissao":"31/03/2016",
+      "quantidade":2,
+      "nf":"4545445",
+      "serie":"1",
+      "operacao":"FATURAMENTO"
+   }
+}
+```
 
 ## Noticando uma devolução
 
