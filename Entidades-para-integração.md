@@ -23,4 +23,4 @@ Todas as entidades possuem um campo chamado "status" do tipo String que aceita a
 - [[Tratamentos]]
 - [[Produtos]]
 - [[Vendedores]]
-	- [[Clientes]]
+- [[Clientes]]
