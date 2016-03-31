@@ -25,6 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
    - `enderecos` uma lista de objetos Endereco. É __obrigatório__ ter um endereço do tipo __FATURAMENTO__
      - `tipo` (String: 15): Aceita um entre ENTREGA, COBRANCA, FATURAMENTO, RESIDENCIAL, COMERCIAL
      - `logradouro` (String: 30)
+     - `numero` (String: 10)
      - `bairro` (String: 30)
      - `codigoPostal` (String: 10): CEP
      - `cidadeIbge` (String: 15): Código IBGE da cidade. O Agroshow utiliza esse código para vincular a cidade.
