@@ -10,3 +10,17 @@ Os tipos aceitos são:
 - Date: data no formato dd/MM/yyyy
 
 Todas as entidades possuem um campo chamado "status" do tipo String que aceita apenas três valores, "ATIVO", "INATIVO" e "BLOQUEADO".
+
+## Lista de Entidades
+
+        - [[Unidades]]
+	- [[Embalagens]]
+	- [[Espécies]]
+	- [[Tecnologias]]
+	- [[Geração]]
+	- [[Variedades]]
+	- [[Produtos Semente]]
+	- [[Tratamentos]]
+	- [[Produtos]]
+	- [[Vendedores]]
+	- [[Clientes]]
