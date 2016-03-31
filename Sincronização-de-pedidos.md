@@ -72,19 +72,19 @@ GET http://api.agroshow.biz/api/pedidos?_nq=liberados
      - `valorUnitario` (Double): valor unitário da venda
      - `valorTotal` (Double)
  - `vendedor`
-   - `id` (Integer) ID da entidade [[Vendedores]] no Agroshow
-   - `idImportado` (String: 15) ID da entidade [[Vendedores]] no seu ERP
+    - `id` (Integer) ID da entidade [[Vendedores]] no Agroshow
+    - `idImportado` (String: 15) ID da entidade [[Vendedores]] no seu ERP
  - `transportadora`
     - `id` (Integer) ID da entidade [[Transportadoras]] no Agroshow
     - `idImportado` (String: 15) ID da entidade [[Transportadoras]] no seu ERP
  - `quantidadeParcelas` (Integer)
  - `parcelas` uma lista de objetos Parcela
-   - `id` (Intger) ID da parcela no Agroshow
-   - `numero` (Integer)
-   - `dataVencimento` (Date): no formato dd/MM/yyyy
-   - `valor` (Double)
-   - `observacao` (String: 1000)
-- `status` (String: 15): um entre PENDENTE,A_REVISAR, AGUARDANDO_LIBERACAO, BLOQUEADO, FATURADO_PARCIAL, A_FATURAR, AGUARDAR_FATURAMENTO, FATURADO      
+    - `id` (Intger) ID da parcela no Agroshow
+    - `numero` (Integer)
+    - `dataVencimento` (Date): no formato dd/MM/yyyy
+    - `valor` (Double)
+    - `observacao` (String: 1000)
+ - `status` (String: 15): um entre PENDENTE,A_REVISAR, AGUARDANDO_LIBERACAO, BLOQUEADO, FATURADO_PARCIAL, A_FATURAR, AGUARDAR_FATURAMENTO, FATURADO      
      
 ```json
 
