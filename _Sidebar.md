@@ -3,7 +3,6 @@
 	- [[Buscando Registros|Como-Funciona#buscando-registros]]
 	- [[Criando Novos Registros|Como-Funciona#criando-novos-registros]]
 	- [[Atualizando Registros|Como-Funciona#atualizando-registros]]
-	- [[Excluindo Registros|Como-Funciona#excluindo-registros]]
 	- [[Validação de Dados|Como-Funciona#valida%C3%A7%C3%A3o-de-dados]]
 	- [[Criação e Atualização de cadastros alternativa (Importação)|Como-Funciona#Criação e Atualização de cadastros alternativa (Importação)]]
 - [[Entidades para integração]]
