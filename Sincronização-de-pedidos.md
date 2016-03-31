@@ -249,4 +249,52 @@ Retorna um status HTTP de acordo com o sucesso ou não da operação,
 
 ## Noticando uma devolução
 
+*É o mesmo precesso da notificação de faturamento, apenas o campo 'operação' assume o valor 'DEVOLUCAO'*
+### URL
+
+- POST http://api.agroshow.biz/api/pedidos/ < ID_PEDIDO > /itens/ < ID_ITEM_PEDIDO > /movimentacoes
+
+Onde:
+- `ID_PEDIDO` é o ID do pedido no Agroshow
+- `ID_ITEM_PEDIDO` é o ID do item pedido no AGroshow
+ 
+
+### Parâmetros
+
+Envie um JSON no corpo da requisição, contendo:
+
+- `dataEmissao` (Date): no fomato dd/MM/yyyy, data faturamento ou emissão da Nota fiscal
+- `quantidade` (Double): Quantidade do item pedido que foi faturado
+- `nf` (String: 10): Número da nota fiscal
+- `serie` (String: 3): série da nota fiscal
+- `operacao` (String: 15): Neste caso o valor sempre é DEVOLUCAO.
+
+### Exemplo
+Realizando a devolução do item pedido de ID 123 do pedido 987:
+
+POST http://api.agroshow.biz/api/pedidos/987/itens/123/movimentacoes
+
+Content-Type: application/json; charset=utf-8
+ 
+X-AUTH-TOKEN: b09c6d426f884a1b4a832fd8
+
+```json
+{
+   "movimentacao":{
+      "dataEmissao":"31/03/2016",
+      "quantidade":2,
+      "nf":"4545445",
+      "serie":"1",
+      "operacao":"DEVOLUCAO"
+   }
+}
+```
+
+### Retorno
+
+Retorna um status HTTP de acordo com o sucesso ou não da operação,
+
+- __Sucesso__: HTTP Status: 200 - OK
+- __Erro__: HTTP Status: 400 - BAD REQUEST
+
 
