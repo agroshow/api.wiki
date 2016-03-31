@@ -1,4 +1,4 @@
-
+- [[Home]]
 - [[Como Funciona]]
 	- [[Buscando Registros|Como-Funciona#buscando-registros]]
 	- [[Criando Novos Registros|Como-Funciona#criando-novos-registros]]
